@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Performance Replica — Before</title>
+  <!-- Large JavaScript library loaded in head and never used -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.5.0/echarts.min.js"></script>
+  <!-- Blocking scripts before content -->
+  <script src="js/app.js"></script>
+  <script src="js/widget.js"></script>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      color: #111827;
+      background-color: #f9fafb;
+    }
+    header {
+      background: #111827;
+      color: #ffffff;
+      padding: 1rem 1.5rem;
+    }
+    header .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+    .hero {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+    .hero h1 {
+      margin-top: 0;
+      font-size: 1.75rem;
+    }
+    .hero video {
+      width: 100%;
+      max-width: 600px;
+      display: block;
+      margin: 1rem 0;
+      background: #000000;
+    }
+    .hero-image-wrap {
+      margin-top: 1.25rem;
+    }
+    .section-card {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+    .photo {
+      width: 100%;
+      max-width: 600px;
+      display: block;
+      margin: 1rem 0;
+    }
+    .caption-box {
+      padding: 0.75rem 1rem;
+      background: #eef2ff;
+      border-radius: 6px;
+    }
+    .spacer {
+      padding: 2rem 0;
+    }
+    .faq-toggle {
+      display: block;
+      width: 100%;
+      text-align: left;
+      padding: 0.75rem 1rem;
+      margin-top: 0.5rem;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      background: #f3f4f6;
+      font: inherit;
+      cursor: pointer;
+    }
+    .faq-panel {
+      padding: 0.75rem 1rem;
+      border: 1px solid #e5e7eb;
+      border-top: 0;
+    }
+    .widget-badge {
+      display: inline-block;
+      padding: 0.5rem 0.875rem;
+      background: #1f2937;
+      color: #ffffff;
+      border-radius: 999px;
+      font-size: 0.875rem;
+    }
+    footer {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 1rem 1.5rem;
+      color: #4b5563;
+      border-top: 1px solid #e5e7eb;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <strong>Placeholder Replica</strong>
+      <nav aria-label="Placeholder navigation">Section One | Section Two | FAQ</nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Sample Landing Page Performance Replica</h1>
+      <p>
+        This placeholder page demonstrates common loading bottlenecks using synthetic media and placeholder text only.
+      </p>
+      <video id="hero-video" src="video/hero-720.mp4" autoplay muted loop playsinline></video>
+      <div class="hero-image-wrap">
+        <img class="photo" src="img/photo-1.jpg" alt="Placeholder primary showcase graphic">
+        <div class="caption-box">
+          <strong>Primary Placeholder Panel:</strong> Generic descriptive caption displayed directly beneath the first showcase graphic.
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card spacer">
+      <h2>Placeholder Overview Block</h2>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+      </p>
+      <p>
+        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+        Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+      </p>
+    </section>
+
+    <section class="section-card">
+      <h2>Placeholder Feature Two</h2>
+      <p>
+        Additional placeholder paragraph separating below-the-fold sections to simulate standard document height and scrolling behavior.
+      </p>
+      <img class="photo" src="img/photo-2.jpg" alt="Placeholder secondary showcase graphic">
+      <div class="caption-box">
+        <strong>Feature Two Summary:</strong> Generic placeholder summary text below the second 3000px image.
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Placeholder Feature Three</h2>
+      <p>
+        Another placeholder section containing introductory text before the third full-resolution placeholder photograph.
+      </p>
+      <img class="photo" src="img/photo-3.jpg" alt="Placeholder third showcase graphic">
+      <div class="caption-box">
+        <strong>Feature Three Summary:</strong> Generic placeholder summary text below the third 3000px image.
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Placeholder Feature Four</h2>
+      <p>
+        Final showcase section with placeholder copy and the fourth full-size placeholder photograph rendered at 600px width.
+      </p>
+      <img class="photo" src="img/photo-4.jpg" alt="Placeholder fourth showcase graphic">
+      <div class="caption-box">
+        <strong>Feature Four Summary:</strong> Generic placeholder summary text below the fourth 3000px image.
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Placeholder Questions</h2>
+      <button class="faq-toggle" type="button" aria-expanded="false">How are these assets generated?</button>
+      <div class="faq-panel" hidden>All placeholder images and video clips on this page are generated locally for testing.</div>
+      <button class="faq-toggle" type="button" aria-expanded="false">Are any third-party analytics included?</button>
+      <div class="faq-panel" hidden>No analytics or tracking scripts are included in this replica.</div>
+    </section>
+  </main>
+
+  <footer>
+    <div id="widget-root"></div>
+    <p>Placeholder Footer &copy; <span id="footer-year">2026</span></p>
+  </footer>
+</body>
+</html>
