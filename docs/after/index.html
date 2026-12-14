@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Performance Replica — Before</title>
+  <title>Performance Replica — After</title>
   <!-- Large JavaScript library loaded in head and never used -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.5.0/echarts.min.js"></script>
   <!-- Blocking scripts before content -->
@@ -130,7 +130,10 @@
       </p>
       <video id="hero-video" src="video/hero-720.mp4" autoplay muted loop playsinline></video>
       <div class="hero-image-wrap">
-        <img class="photo" src="img/photo-1.jpg" alt="Placeholder primary showcase graphic">
+        <img class="photo" src="img/photo-1-1200.webp"
+             srcset="img/photo-1-600.webp 600w, img/photo-1-1200.webp 1200w"
+             sizes="(max-width: 700px) 100vw, 600px"
+             alt="Placeholder primary showcase graphic">
         <div class="caption-box">
           <strong>Primary Placeholder Panel:</strong> Generic descriptive caption displayed directly beneath the first showcase graphic.
         </div>
@@ -154,31 +157,40 @@
       <p>
         Additional placeholder paragraph separating below-the-fold sections to simulate standard document height and scrolling behavior.
       </p>
-      <img class="photo" src="img/photo-2.jpg" alt="Placeholder secondary showcase graphic">
+      <img class="photo" src="img/photo-2-1200.webp"
+           srcset="img/photo-2-600.webp 600w, img/photo-2-1200.webp 1200w"
+           sizes="(max-width: 700px) 100vw, 600px"
+           alt="Placeholder secondary showcase graphic">
       <div class="caption-box">
-        <strong>Feature Two Summary:</strong> Generic placeholder summary text below the second 3000px image.
+        <strong>Feature Two Summary:</strong> Generic placeholder summary text below the second showcase image.
       </div>
     </section>
 
     <section class="section-card">
       <h2>Placeholder Feature Three</h2>
       <p>
-        Another placeholder section containing introductory text before the third full-resolution placeholder photograph.
+        Another placeholder section containing introductory text before the third showcase photograph.
       </p>
-      <img class="photo" src="img/photo-3.jpg" alt="Placeholder third showcase graphic">
+      <img class="photo" src="img/photo-3-1200.webp"
+           srcset="img/photo-3-600.webp 600w, img/photo-3-1200.webp 1200w"
+           sizes="(max-width: 700px) 100vw, 600px"
+           alt="Placeholder third showcase graphic">
       <div class="caption-box">
-        <strong>Feature Three Summary:</strong> Generic placeholder summary text below the third 3000px image.
+        <strong>Feature Three Summary:</strong> Generic placeholder summary text below the third showcase image.
       </div>
     </section>
 
     <section class="section-card">
       <h2>Placeholder Feature Four</h2>
       <p>
-        Final showcase section with placeholder copy and the fourth full-size placeholder photograph rendered at 600px width.
+        Final showcase section with placeholder copy and the fourth showcase photograph rendered at 600px width.
       </p>
-      <img class="photo" src="img/photo-4.jpg" alt="Placeholder fourth showcase graphic">
+      <img class="photo" src="img/photo-4-1200.webp"
+           srcset="img/photo-4-600.webp 600w, img/photo-4-1200.webp 1200w"
+           sizes="(max-width: 700px) 100vw, 600px"
+           alt="Placeholder fourth showcase graphic">
       <div class="caption-box">
-        <strong>Feature Four Summary:</strong> Generic placeholder summary text below the fourth 3000px image.
+        <strong>Feature Four Summary:</strong> Generic placeholder summary text below the fourth showcase image.
       </div>
     </section>
 
