@@ -1,0 +1,6 @@
+file,requested_url,fetch_time,lighthouse_version,mode,score,lcp_ms,tbt_ms,cls,fcp_ms,si_ms
+runs/replica-after-fix6-local-mobile-1.report.json,http://localhost:8000/after/,2026-12-14T06:36:05.052Z,13.8.0,mobile,0.79,954.185,777,0.09938372364883212,873.0925,1368.5231354089055
+runs/replica-after-fix6-local-mobile-2.report.json,http://localhost:8000/after/,2026-12-14T06:36:32.625Z,13.8.0,mobile,0.64,2391.48408,1006.5,0.19165641664409205,2221.32272,3308.7936380413935
+runs/replica-after-fix6-local-mobile-3.report.json,http://localhost:8000/after/,2026-12-14T06:37:04.061Z,13.8.0,mobile,0.8,762.8530000000001,727.5,0.09938372364883212,610.4265,1153.2994540010006
+runs/replica-after-fix6-local-mobile-4.report.json,http://localhost:8000/after/,2026-12-14T06:37:25.657Z,13.8.0,mobile,0.76,1067.3140000000003,603.0000000000001,0.19098633385588368,657.407,1231.2037875299884
+runs/replica-after-fix6-local-mobile-5.report.json,http://localhost:8000/after/,2026-12-14T06:37:46.867Z,13.8.0,mobile,0.78,1043.6067,512.5000000000001,0.19165641664409205,751.80335,1317.149582125764
