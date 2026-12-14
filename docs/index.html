@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Synthetic Performance Replica — Before &amp; After Index</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.55;
+      color: #0f172a;
+      background: #f8fafc;
+    }
+    header {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 1.5rem 1.25rem;
+    }
+    header .wrap, main {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+    header h1 { margin: 0 0 0.35rem 0; font-size: 1.6rem; }
+    header p { margin: 0; color: #cbd5e1; font-size: 0.95rem; }
+    main { padding: 1.5rem 1.25rem 3rem; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 1.25rem;
+    }
+    .card h2 { margin-top: 0; font-size: 1.15rem; }
+    .btn {
+      display: inline-block;
+      margin-top: 0.5rem;
+      padding: 0.55rem 1rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: #ffffff;
+      background: #2563eb;
+    }
+    .btn.before { background: #dc2626; }
+    .btn.after { background: #16a34a; }
+    .panel {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 6px;
+      border: 1px solid #e2e8f0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 0.55rem 0.7rem;
+      text-align: left;
+    }
+    th { background: #f1f5f9; }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+    figure { margin: 0; }
+    figcaption {
+      margin-top: 0.4rem;
+      font-size: 0.85rem;
+      color: #475569;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Synthetic Performance Replica (Before &amp; After)</h1>
+      <p>Placeholder demonstration pages measured locally with Lighthouse 13.8.0 (synthetic assets only, no tracking).</p>
+    </div>
+  </header>
+  <main>
+    <div class="cards">
+      <section class="card">
+        <h2>Baseline Variant (<code>/before/</code>)</h2>
+        <p>Eager 720p autoplay MP4 hero video, 3000 px JPG images rendered without dimensions, blocking local scripts, and an unused CDN JS bundle in <code>&lt;head&gt;</code>.</p>
+        <a class="btn before" href="./before/">Open Before Page &rarr;</a>
+      </section>
+      <section class="card">
+        <h2>Optimized Variant (<code>/after/</code>)</h2>
+        <p>Responsive WebP images with <code>srcset</code>/<code>sizes</code>, high-priority LCP preload, post-load video poster swap, deferred JS, lazy below-fold images, and explicit 16:9 dimensions.</p>
+        <a class="btn after" href="./after/">Open After Page &rarr;</a>
+      </section>
+    </div>
+
+    <section class="panel">
+      <h2>Mobile LCP Progression (Baseline &rarr; Fixes 1&ndash;7 &rarr; Final)</h2>
+      <img src="screenshots/replica-lcp-progression.png" width="960" height="480" alt="Bar chart showing mobile LCP dropping from 5.16 s baseline to 1.07 s final across Fixes 1-7">
+    </section>
+
+    <section class="panel">
+      <h2>Lighthouse 13.8.0 Median Results (<code>statistics.median</code>, n = 5 runs each)</h2>
+      <table>
+        <thead>
+          <tr><th>Variant / Mode</th><th>Score</th><th>LCP</th><th>TBT</th><th>CLS</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Before &mdash; Mobile</td><td>0.55</td><td>5.16 s (5157.56 ms)</td><td>420.5 ms</td><td>0</td></tr>
+          <tr><td><strong>Final After &mdash; Mobile</strong></td><td><strong>0.88</strong></td><td><strong>1.07 s (1065.96 ms)</strong></td><td><strong>465.0 ms</strong></td><td><strong>0</strong></td></tr>
+          <tr><td>Before &mdash; Desktop</td><td>0.98</td><td>0.87 s (874.63 ms)</td><td>25.5 ms</td><td>0.0547</td></tr>
+          <tr><td><strong>Final After &mdash; Desktop</strong></td><td><strong>1.00</strong></td><td><strong>0.29 s (286.54 ms)</strong></td><td><strong>35.0 ms</strong></td><td><strong>0</strong></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="panel">
+      <h2>Visual Previews &amp; Lighthouse Reports</h2>
+      <div class="grid-2">
+        <figure>
+          <img src="screenshots/lighthouse-before-mobile-4.png" width="1280" height="860" loading="lazy" alt="Lighthouse mobile report for before variant">
+          <figcaption>Baseline Mobile Run 4 (LCP 5.7 s, TBT 520 ms, Score 0.55)</figcaption>
+        </figure>
+        <figure>
+          <img src="screenshots/lighthouse-after-final-mobile-2.png" width="1280" height="860" loading="lazy" alt="Lighthouse mobile report for final after variant">
+          <figcaption>Final After Mobile Run 2 (LCP 1.1 s, Speed Index 1.2 s, CLS 0)</figcaption>
+        </figure>
+        <figure>
+          <img src="screenshots/replica-before-desktop.png" width="1280" height="860" loading="lazy" alt="Replica before page desktop view">
+          <figcaption>Replica <code>/before/</code> Desktop Render</figcaption>
+        </figure>
+        <figure>
+          <img src="screenshots/replica-after-desktop.png" width="1280" height="860" loading="lazy" alt="Replica after page desktop view">
+          <figcaption>Replica <code>/after/</code> Desktop Render</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
